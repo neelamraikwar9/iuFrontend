@@ -12,7 +12,7 @@ export default function App() {
   useEffect(() => {
     const fetchImages = async () => {
       try {
-        const response = await axios.get("http://localhost:4000/images");
+        const response = await axios.get("https://iu-apis-b-hvhl.vercel.app/images");
         if(response.data) {
           setImages(response.data);
         } else {
@@ -43,7 +43,7 @@ export default function App() {
 
     try {
       const response = await axios.post(
-        "http://localhost:4000/upload",
+        "https://iu-apis-b-hvhl.vercel.app/upload",
         formData,
         {
           headers: {
